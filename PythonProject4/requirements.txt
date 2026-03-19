@@ -1,0 +1,6 @@
+requests
+pandas
+SQLAlchemy>=2.0.35,<3.0
+selenium
+psycopg2-binary
+

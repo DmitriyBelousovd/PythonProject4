@@ -1,0 +1,59 @@
+2026-03-19 16:35:23 [INFO] Инициализация БД
+2026-03-19 16:35:23 [INFO] Запуск обработки Федресурс (Задача №1)
+2026-03-19 16:35:23 [INFO] Инициализация сессии Федресурс
+2026-03-19 16:35:24 [INFO] Всего ИНН к обработке: 3
+2026-03-19 16:35:24 [INFO] ИНН 1/3: 231138771115
+2026-03-19 16:35:24 [INFO] Сохранено дело по ИНН 231138771115: номер А32-28873/2024, последняя дата 2025-10-03
+2026-03-19 16:35:26 [INFO] ИНН 2/3: 9909300537
+2026-03-19 16:35:27 [INFO] Сохранено дело по ИНН 9909300537: номер А41-24067/2024, последняя дата 2025-12-22
+2026-03-19 16:35:29 [INFO] ИНН 3/3: 9909386904
+2026-03-19 16:35:29 [INFO] Сохранено дело по ИНН 9909386904: номер А40-51284/2024, последняя дата 2024-10-13
+2026-03-19 16:35:31 [INFO] Запуск обработки kad.arbitr.ru (Задача №2)
+2026-03-19 16:35:31 [INFO] Дел для обработки на kad.arbitr.ru: 3
+2026-03-19 16:35:32 [WARNING] There was an error managing chrome (error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json): error trying to connect: Удаленный хост принудительно разорвал существующее подключение. (os error 10054)); using driver found in the cache
+2026-03-19 16:35:33 [INFO] Дело 1/3: А32-28873/2024
+2026-03-19 16:35:59 [WARNING] Ошибка Selenium при обработке дела А32-28873/2024: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff621631185+14cc5]
+	chromedriver!GetHandleVerifier [0x7ff6216311f0+14d30]
+	chromedriver!(No symbol) [0x7ff62139db6d]
+	chromedriver!(No symbol) [0x7ff6213f7082]
+	chromedriver!(No symbol) [0x7ff6213f738c]
+	chromedriver!(No symbol) [0x7ff6214473f7]
+	chromedriver!(No symbol) [0x7ff621443f7b]
+	chromedriver!(No symbol) [0x7ff6213e96e8]
+	chromedriver!(No symbol) [0x7ff6213ea5d3]
+	chromedriver!GetHandleVerifier [0x7ff621935edd+319a1d]
+	chromedriver!GetHandleVerifier [0x7ff6219305bd+3140fd]
+	chromedriver!GetHandleVerifier [0x7ff621952aba+3365fa]
+	chromedriver!GetHandleVerifier [0x7ff62164cb25+30665]
+	chromedriver!GetHandleVerifier [0x7ff621655c7c+397bc]
+	chromedriver!GetHandleVerifier [0x7ff62163a5a4+1e0e4]
+	chromedriver!GetHandleVerifier [0x7ff62163a756+1e296]
+	chromedriver!GetHandleVerifier [0x7ff62161f067+2ba7]
+	KERNEL32!BaseThreadInitThunk [0x7ffc97067374+14]
+	ntdll!RtlUserThreadStart [0x7ffc9737cc91+21]
+
+2026-03-19 16:36:02 [INFO] Дело 2/3: А41-24067/2024
+2026-03-19 16:36:14 [INFO] Сохранён документ по делу А41-24067/2024: дата 2026-02-10, наименование 'О прекращении производства по заявлению/жалобе', подпись=False
+2026-03-19 16:36:16 [INFO] Дело 3/3: А40-51284/2024
+2026-03-19 16:36:28 [INFO] Сохранён документ по делу А40-51284/2024: дата 2024-10-14, наименование 'Об отказе в удовлетворении заявления об ускорении рассмотрения дела', подпись=False
+2026-03-19 16:36:32 [INFO] Браузер закрыт
+2026-03-19 16:36:36 [INFO] Работа завершена
+2026-03-19 16:39:36 [INFO] Инициализация БД
+2026-03-19 16:39:36 [INFO] Запуск обработки Федресурс (Задача №1)
+2026-03-19 16:39:36 [INFO] Инициализация сессии Федресурс
+2026-03-19 16:39:37 [INFO] Всего ИНН к обработке: 3
+2026-03-19 16:39:37 [INFO] ИНН 1/3: 231138771115
+2026-03-19 16:39:37 [INFO] Запись для ИНН 231138771115, дела А32-28873/2024 уже существует с той же датой, пропуск
+2026-03-19 16:39:39 [INFO] ИНН 2/3: 9909300537
+2026-03-19 16:39:40 [INFO] Запись для ИНН 9909300537, дела А41-24067/2024 уже существует с той же датой, пропуск
+2026-03-19 16:39:42 [INFO] ИНН 3/3: 9909386904
+2026-03-19 16:39:42 [INFO] Запись для ИНН 9909386904, дела А40-51284/2024 уже существует с той же датой, пропуск
+2026-03-19 16:39:44 [INFO] Запуск обработки kad.arbitr.ru (Задача №2)
+2026-03-19 16:39:44 [INFO] Дел для обработки на kad.arbitr.ru: 1
+2026-03-19 16:39:45 [WARNING] There was an error managing chrome (error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json): error trying to connect: Удаленный хост принудительно разорвал существующее подключение. (os error 10054)); using driver found in the cache
+2026-03-19 16:39:46 [INFO] Дело 1/1: А32-28873/2024
+2026-03-19 16:40:00 [INFO] Сохранён документ по делу А32-28873/2024: дата 2025-11-19, наименование 'О возвращении заявления/жалобы', подпись=True
+2026-03-19 16:40:04 [INFO] Браузер закрыт
+2026-03-19 16:40:08 [INFO] Работа завершена
